@@ -8,7 +8,7 @@
 **About me**
 <br>
 
-- I recenty graduated from Northeastern University - College of Science with a Master's in Bioinformatics spz. in Data Analytics.
+- Bioinformatics professional with 3 years of experience in end-to-end NGS pipeline development, analysis and reporing, graduated from Northeastern University - College of Science with a Master's in Bioinformatics spz. in Data Analytics.
 - I bring a blend of phamaceutical sciences and data skills to the table.
 - I excel in omics data integration, analysis, NGS pipeiline development and predictive modeling.
 - I am eager to contribute to the life sciences industry and make a meaningful impact on human health. Feel free to reach out for collaborations, ideas or just to chat
